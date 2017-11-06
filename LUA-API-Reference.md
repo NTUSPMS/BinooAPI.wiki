@@ -4,7 +4,7 @@
     b:AddGazeTarget("red")
     b:AddEvent("red","CLICK","ClickCorrect")
     function ClickCorrect()
-        b:SendCommand("MESSAGE|You Win!")
+        b:ShowMessage("Clicked Object")
         b:ClearObjects()
     end
 
