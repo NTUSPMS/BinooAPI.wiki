@@ -1,3 +1,31 @@
+### Contents
+- [Interactive Objects](https://github.com/NTUSPMS/BinooAPI/wiki/LUA-API-Reference#interactive-objects)
+- [Using External Objects](https://github.com/NTUSPMS/BinooAPI/wiki/LUA-API-Reference#using-external-objects)
+- [Using External Objects](https://github.com/NTUSPMS/BinooAPI/wiki/LUA-API-Reference#using-external-objects)
+- [Animation Component](https://github.com/NTUSPMS/BinooAPI/wiki/LUA-API-Reference#animation-component)
+- [Internal Variables](https://github.com/NTUSPMS/BinooAPI/wiki/LUA-API-Reference#internal-variables)
+- [Using CommandServer Commands](https://github.com/NTUSPMS/BinooAPI/wiki/LUA-API-Reference#using-commandserver-commands)
+- [Controlling Modes & Scripts](https://github.com/NTUSPMS/BinooAPI/wiki/LUA-API-Reference#controlling-modes--scripts)
+- [Creating GameObjects](https://github.com/NTUSPMS/BinooAPI/wiki/LUA-API-Reference#creating-gameobjects)
+- [Procedural Meshes](https://github.com/NTUSPMS/BinooAPI/wiki/LUA-API-Reference#procedural-meshes)
+- [Working with GameObjects](https://github.com/NTUSPMS/BinooAPI/wiki/LUA-API-Reference#working-with-gameobjects)
+- [Moving and Scaling Objects](https://github.com/NTUSPMS/BinooAPI/wiki/LUA-API-Reference#moving--scaling-objects)
+- [Working with Lines](https://github.com/NTUSPMS/BinooAPI/wiki/LUA-API-Reference#working-with-lines)
+- [Queries](https://github.com/NTUSPMS/BinooAPI/wiki/LUA-API-Reference#queries)
+- [Text](https://github.com/NTUSPMS/BinooAPI/wiki/LUA-API-Reference#text)
+- [Videos](https://github.com/NTUSPMS/BinooAPI/wiki/LUA-API-Reference#videos)
+- [PhotoSpheres](https://github.com/NTUSPMS/BinooAPI/wiki/LUA-API-Reference#photospheres)
+- [Sending Data to Server](https://github.com/NTUSPMS/BinooAPI/wiki/LUA-API-Reference#sending-data-to-server)
+- [Debugging](https://github.com/NTUSPMS/BinooAPI/wiki/LUA-API-Reference#debugging)
+- [Audio and Sounds](https://github.com/NTUSPMS/BinooAPI/wiki/LUA-API-Reference#audio--sounds)
+- [Saving/Loading Local Data](https://github.com/NTUSPMS/BinooAPI/wiki/LUA-API-Reference#saving--loading-local-data)
+- [Working with Textures](https://github.com/NTUSPMS/BinooAPI/wiki/LUA-API-Reference#working-with-textures)
+- [Multiplayer](https://github.com/NTUSPMS/BinooAPI/wiki/LUA-API-Reference#multiplayer)
+- [Notifications](https://github.com/NTUSPMS/BinooAPI/wiki/LUA-API-Reference#notifications)
+- [Common Errors](https://github.com/NTUSPMS/BinooAPI/wiki/LUA-API-Reference#common-errors)
+
+***
+
 ## Example Script
     b = BinooAPI
     b:CreateSphere("red",1,3,0,0)
@@ -38,7 +66,7 @@ More examples: https://github.com/NTUSPMS/BinooAPI
     - loads assetbundle from server url and instantiates to scene
 - void LoadBundle(string bundleURL, string name)
     - loads assetbundle from server url and instantiates to scene and sets name
-    - example: `b:LoadBundle("https://dev.edu2vr.com/public/asset-bundle/$PLATFORM$/Fossils%20and%20Skeletons/Dinosaur%20skull","skull")`
+    - example: `b:LoadBundle("https://binoo.edu2vr.com/public/asset-bundle/$PLATFORM$/Fossils%20and%20Skeletons/Dinosaur%20skull","skull")`
     - NOTE: $PLATFORM$-string is required to allow different platforms to load their own bundle
     - NOTE: loading is asynchronous, so the object wont be available until loading has finished
 - void CleanBundleCache()
@@ -88,7 +116,7 @@ More examples: https://github.com/NTUSPMS/BinooAPI
 ### Using CommandServer Commands
 - void SendCommand(string command)
     - executes CommandServer commands on client
-    - list of available commands: https://github.com/NTUSPMS/SimulationViewer/wiki/CommandServer
+    - list of available commands: *link-missing*
     - example to show message: `b:SendCommand("MESSAGE|HelloWorld!")`
 - void Cmd(string command)
     - short version of SendCommand
@@ -146,7 +174,6 @@ More examples: https://github.com/NTUSPMS/BinooAPI
 - void AddEvent(string target, string eventType, string functionName)
     - attaches event script to target gameobject
     - note: You must add AddGazeTarget() first, otherwise event function does not get registered
-    - example: https://github.com/NTUSPMS/LuaModuleTest/blob/master/examples/attach-function-to-gameobject-event.lua
 - void AddEvent(string target, string eventType, string functionName, string parameter)
     - attaches event script to target gameobject with parameter to send for that function
 - void RemoveEvent(string target, string eventType)
@@ -312,7 +339,6 @@ More examples: https://github.com/NTUSPMS/BinooAPI
 ### Sending Data To Server
 - void ServerLog(string msg)
     - sends data to logging server, commandserver appends unique user id to the message
-    - example https://github.com/NTUSPMS/LuaModuleTest/blob/master/examples/Logging/server-log-msg.lua
 
 ### Debugging
 - void Log(string msg)
@@ -331,7 +357,6 @@ More examples: https://github.com/NTUSPMS/BinooAPI
         - blip "0,.5,,.1526,,.1299,.3,.581,,,,,,,,,,,,,.3828,,,,,1,,,.1,,,"
 - void PlaySound(string soundName)
     - plays sound from built-in library
-    - list of filenames: https://github.com/NTUSPMS/SimulationViewer/tree/master/Assets/Resources/library/audio
 - void StopAllSounds()
     - stops currently playing sound clips (including AUDIO command sound loaded from url)
 
@@ -366,7 +391,7 @@ More examples: https://github.com/NTUSPMS/BinooAPI
 - void AssignTexture(string target, string id)
     - assign texture to target gameobject material
 - AssignLibraryTexture(string target, string textureName)
-    - assigns texture from library, list: https://github.com/NTUSPMS/SimulationViewer/tree/master/Assets/Resources/library/textures
+    - assigns texture from library, list: *link missing*
 - void SetPixel(string id, int x, int y, int r, int g, int b)
     - draw pixel to texture
 - string GetPixel(string id, int x, int y)
