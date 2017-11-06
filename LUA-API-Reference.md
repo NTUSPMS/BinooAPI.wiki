@@ -8,7 +8,7 @@
         b:ClearObjects()
     end
 
-More at: https://github.com/NTUSPMS/LuaModuleTest/tree/master/examples
+More examples: https://github.com/NTUSPMS/BinooAPI
 
 ## LUA Unity API reference
 
