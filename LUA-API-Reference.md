@@ -420,6 +420,15 @@ More examples: https://github.com/NTUSPMS/BinooAPI
     - id is name of the created gameobject
     - int 3D array size (value of 2 would create 2*2*2 array)
     - float worldSize: gameobject width/height/depth in unity world units (meters)
+- void SetFlowFieldCellLength(string id, int nx, int ny, int nz, float length)
+- void SetFlowFieldCellLengths(string id, float length)
+- void SetFlowFieldCellColor(string id, int nx, int ny, int nz, int r, int g, int b, int a = 255)
+- void SetFlowFieldCellColors(string id, int r, int g, int b, int a = 255)
+-  void SetFlowFieldCellRotation(string id, int nx, int ny, int nz, float ax, float ay, float az)
+- void SetFlowFieldCellRotations(string id, float ax, float ay, float az)
+- void SetFlowFieldCellsTowards(string id, string target)
+- void SetFlowFieldLengthsFromDistance(string id, string target, float scale)
+- void SetFlowFieldColorsFromDistance(string id, string target, int[] startColor, int[] endColor)
 
 
 ### Common Errors
