@@ -414,5 +414,13 @@ More examples: https://github.com/NTUSPMS/BinooAPI
 - void HideStaticMessage()
    - hides static message on screen bottom
 
+### FlowFields
+- void CreateFlowField(string id, int arraySize, float worldSize)
+    - Creates flowfield particle array, pivot is in the middle of the gameobject
+    - id is name of the created gameobject
+    - int 3D array size (value of 2 would create 2*2*2 array)
+    - float worldSize: gameobject width/height/depth in unity world units (meters)
+
+
 ### Common Errors
 - "ScriptRuntimeException: attempt to call a nil value", maybe you missed "b:" in front of the method? or "math." in front of "random()"
