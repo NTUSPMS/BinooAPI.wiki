@@ -229,6 +229,9 @@ More examples: https://github.com/NTUSPMS/BinooAPI
 - void TweenMove(string target, float x, float y, float z, float duration)
     - animates object position from current position to target position
     - duration in seconds
+- void TweenMoveX(string target, float distance, float duration)
+- void TweenMoveY(string target, float distance, float duration)
+- void TweenMoveZ(string target, float distance, float duration)
 - void TweenScale(string target, float newScale, float duration)
     - animates object scale from current scale to target scale
     - duration in seconds
