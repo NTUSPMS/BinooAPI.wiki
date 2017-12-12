@@ -449,8 +449,9 @@ bool JumpToAnimationTimeNormalized(string target, float time, bool stopPlaying =
     - set single array cell arrow rotation angle (in euler angles)
 - void SetFlowFieldCellRotations(string id, float ax, float ay, float az)
     - set all arrow rotation angles (in euler angles)
-- void SetFlowFieldCellsTowards(string id, string target)
+- void SetFlowFieldCellsTowards(string id, string target, bool invert = false)
     - set all arrow directions towards target object
+    - invert can be used to flip arrow directions, by default its set to false
 - void SetFlowFieldLengthsFromDistance(string id, string target, float scale)
     - set all arrow lengths based on distance to target object
 - void SetFlowFieldColorsFromDistance(string id, string target, int[] startColor, int[] endColor)
