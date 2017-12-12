@@ -452,8 +452,9 @@ bool JumpToAnimationTimeNormalized(string target, float time, bool stopPlaying =
 - void SetFlowFieldCellsTowards(string id, string target, bool invert = false)
     - set all arrow directions towards target object
     - invert can be used to flip arrow directions, by default its set to false
-- void SetFlowFieldLengthsFromDistance(string id, string target, float scale)
+- void SetFlowFieldLengthsFromDistance(string id, string target, float scale, bool invert = false)
     - set all arrow lengths based on distance to target object
+    - invert can be used to flip arrow length, by default its set to false
 - void SetFlowFieldColorsFromDistance(string id, string target, int[] startColor, int[] endColor)
     - set all arrow colors based on distance to target object (interpolate color from startcolor to endcolor based on min-max distances)
 
