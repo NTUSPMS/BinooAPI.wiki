@@ -352,6 +352,7 @@ bool JumpToAnimationTimeNormalized(string target, float time, bool stopPlaying =
     - returns -1,-1 if invalid
 - void PhotoSphere_SetPointerToObject(string target)
     - sets pointer to object (using the GetUVCoordinateForObject())
+- void 
 
 ### Sending Data To Server
 - void ServerLog(string msg)
@@ -458,6 +459,10 @@ bool JumpToAnimationTimeNormalized(string target, float time, bool stopPlaying =
 - void SetFlowFieldColorsFromDistance(string id, string target, int[] startColor, int[] endColor)
     - set all arrow colors based on distance to target object (interpolate color from startcolor to endcolor based on min-max distances)
 
+### Terrain
+- void CreateTerrain(string id, int size, float x = 0, float y = 0, float z = 0, int terrainMaxHeight = 300, int heightmapResolution = 512, int baseMapResolution = 512, int detailResolution = 512, int resolutionPerPath = 8)
+    - creates terrain object
+    - size is world size in meters, other parameters are optional (resolutions should be kept low <1024 on mobile)
 
 ### Common Errors
 - "ScriptRuntimeException: attempt to call a nil value", maybe you missed "b:" in front of the method? or "math." in front of "random()"
