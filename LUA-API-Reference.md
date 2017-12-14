@@ -352,7 +352,10 @@ bool JumpToAnimationTimeNormalized(string target, float time, bool stopPlaying =
     - returns -1,-1 if invalid
 - void PhotoSphere_SetPointerToObject(string target)
     - sets pointer to object (using the GetUVCoordinateForObject())
-- void 
+- void PhotoSphere_HideSpheres()
+    - hides photospheres
+- void PhotoSphere_ShowSpheres()
+    - shows photospheres
 
 ### Sending Data To Server
 - void ServerLog(string msg)
