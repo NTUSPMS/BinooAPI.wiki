@@ -286,9 +286,6 @@ bool JumpToAnimationTimeNormalized(string target, float time, bool stopPlaying =
     - result string is in format: x,y,z
 - bool FindObject(string target)
     - returns true if gameobject can be founded, or false if not found
-- Vector3 GetPlayerPosition()
-    - returns (this) player position
-    - result string is in format: x,y,z
 - float TimeSinceLastTap()
     - returns time in seconds since last tap event (accelerometer tap detection)
     - returns negative value if no tap events yet
@@ -467,6 +464,13 @@ bool JumpToAnimationTimeNormalized(string target, float time, bool stopPlaying =
     - creates terrain object, with default grass texture
     - size is world size in meters, default position is at 0,0,0 (pivot at the bottom left corner of the terrain)
     - other parameters are optional (resolutions should be kept low <1024 on mobile)
+
+### Player
+- void TogglePlayerMovement(bool toggle)
+    - enable player movement (as in terrain level)
+- Vector3 GetPlayerPosition()
+    - returns (this) player position
+    - result string is in format: x,y,z
 
 ### Common Errors
 - "ScriptRuntimeException: attempt to call a nil value", maybe you missed "b:" in front of the method? or "math." in front of "random()"
