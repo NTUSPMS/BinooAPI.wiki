@@ -473,6 +473,8 @@ bool JumpToAnimationTimeNormalized(string target, float time, bool stopPlaying =
 - Vector3 GetPlayerPosition()
     - returns (this) player position
     - result string is in format: x,y,z
+- void SetPlayerPosition(float x, float y, float z)
+    - sets players position
 
 ### Common Errors
 - "ScriptRuntimeException: attempt to call a nil value", maybe you missed "b:" in front of the method? or "math." in front of "random()"
