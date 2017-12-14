@@ -24,6 +24,8 @@
 - [Notifications](https://github.com/NTUSPMS/BinooAPI/wiki/LUA-API-Reference#notifications)
 - [Common Errors](https://github.com/NTUSPMS/BinooAPI/wiki/LUA-API-Reference#common-errors)
 - [Flow Fields](https://github.com/NTUSPMS/BinooAPI/wiki/LUA-API-Reference#flowfields)
+- [Terrain](https://github.com/NTUSPMS/BinooAPI/wiki/LUA-API-Reference#terrain)
+- [Player](https://github.com/NTUSPMS/BinooAPI/wiki/LUA-API-Reference#player)
 
 ***
 
