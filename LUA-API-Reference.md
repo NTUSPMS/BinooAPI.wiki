@@ -466,6 +466,14 @@ bool JumpToAnimationTimeNormalized(string target, float time, bool stopPlaying =
     - creates terrain object, with default grass texture
     - size is world size in meters, default position is at 0,0,0 (pivot at the bottom left corner of the terrain)
     - other parameters are optional (resolutions should be kept low <1024 on mobile)
+- float GetTerrainWorldHeight(string id, float x, float z)
+    - Gets world Y position from terrain in given world x, z coordinate
+- void DropAndAlignObjectToTerrain(string target, string terrainid, float x, float z)
+    - Moves, drops and aligns object to terrain normal in world x, z position
+- void SetTerrainHeightmapFromPerlinNoise(string id, float noiseScale, float heightScale, float noiseOffsetX = 0, float noiseOffsetZ = 0)
+    - Sets terrainheightmap using perlinnoise
+    - try low noiseScale values, like 0.007
+    - heightscale is value between 0-1. 1 means full terrainMaxHeight
 
 ### Player
 - void TogglePlayerMovement(bool toggle)
