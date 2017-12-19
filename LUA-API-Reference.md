@@ -468,8 +468,9 @@ bool JumpToAnimationTimeNormalized(string target, float time, bool stopPlaying =
     - other parameters are optional (resolutions should be kept low <1024 on mobile)
 - float GetTerrainWorldHeight(string id, float x, float z)
     - Gets world Y position from terrain in given world x, z coordinate
-- void DropAndAlignObjectToTerrain(string target, string terrainid, float x, float z)
+- void DropObjectToTerrain(string target, string terrainid, float x, float z, bool align = true)
     - Moves, drops and aligns object to terrain normal in world x, z position
+    - Optional param to align to surface normal
 - void SetTerrainHeightmapFromPerlinNoise(string id, float noiseScale, float heightScale, float noiseOffsetX = 0, float noiseOffsetZ = 0)
     - Sets terrainheightmap using perlinnoise
     - try low noiseScale values, like 0.007
@@ -477,6 +478,9 @@ bool JumpToAnimationTimeNormalized(string target, float time, bool stopPlaying =
 - void SetTerrainHeightmap(string id, string url, float heightScale = 1, bool invert = false)
     - loads grayscale heightmap and assigns to terrain
     - after loading and processing, WaitForMe bool is set to false
+- void SetTerrainTextureFromLibrary(string id, string libraryTexture)
+    - assign texture from library to terrain
+    - Available library textures: "asphalt,bark_black_pine,base_wood,blue_plastic,ceramic,church_tiles,cobblestone,concrete_tiles,fabric_suit_vintage,flooring_board,forest_ground,grass,ground_beach,ground_moss,ground_mud,hexagon_path,macro_hull,marble,metalplate,metropolian_street,moss,paving_stone,sand1,sand2,stylised_brick,stylised_ice,stylised_rock,wood_planks"
 
 ### Player
 - void TogglePlayerMovement(bool toggle)
