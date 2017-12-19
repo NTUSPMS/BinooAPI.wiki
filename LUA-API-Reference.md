@@ -121,10 +121,10 @@ bool JumpToAnimationTimeNormalized(string target, float time, bool stopPlaying =
     - Clears internal string dictionary
 - bool WaitForMe()
     - checks if internal variable 'waitForMe' is true or false
-    - currently only CallLoadText() sets it back to false after loading finished
+    - currently only CallLoadText() and TerrainHeightmapLoadersets() it back to false after loading finished
 - void SetWaitForMe(bool state)
     - sets internal variable 'waitForMe' to true or false
-    - currently only CallLoadText() sets it back to false after loading finished
+    - currently only CallLoadText() and TerrainHeightmapLoadersets() sets it back to false after loading finished
 - 'lastLoadedString'
     - CallLoadText() loads string into this variable
     - currently only used in ParseBVHFromLastLoadedString()
@@ -474,6 +474,9 @@ bool JumpToAnimationTimeNormalized(string target, float time, bool stopPlaying =
     - Sets terrainheightmap using perlinnoise
     - try low noiseScale values, like 0.007
     - heightscale is value between 0-1. 1 means full terrainMaxHeight
+- void SetTerrainHeightmap(string id, string url, float heightScale = 1, bool invert = false)
+    - loads grayscale heightmap and assigns to terrain
+    - after loading and processing, WaitForMe bool is set to false
 
 ### Player
 - void TogglePlayerMovement(bool toggle)
