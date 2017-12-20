@@ -460,6 +460,11 @@ bool JumpToAnimationTimeNormalized(string target, float time, bool stopPlaying =
     - invert can be used to flip arrow length, by default its set to false
 - void SetFlowFieldColorsFromDistance(string id, string target, int[] startColor, int[] endColor)
     - set all arrow colors based on distance to target object (interpolate color from startcolor to endcolor based on min-max distances)
+- void SetCellColorFromDistanceToObject(string id, string target, int x, int y, int z, int[] startColor, int[] endColor)
+    - sets single cell color from distance to object 
+- void SetFlowFieldCellRotationTowards(string id, string target, int x, int y, int z, bool invert = false)
+    - sets single cell color from distance to object
+
 
 ### Terrain
 - void CreateTerrain(string id, int size, float x = 0, float y = 0, float z = 0, int terrainMaxHeight = 300, int heightmapResolution = 512, int baseMapResolution = 512, int detailResolution = 512, int resolutionPerPath = 8)
@@ -490,6 +495,12 @@ bool JumpToAnimationTimeNormalized(string target, float time, bool stopPlaying =
     - result string is in format: x,y,z
 - void SetPlayerPosition(float x, float y, float z)
     - sets players position
+- void TweenMovePlayer(float x, float y, float z, float duration)
+    - animates player position movement
+
+### Math
+- float GetDistance(float sx, float sy, float sz, float tx, float ty, float tz)
+    - returns distance of 2 points (same as Vector3.Distance() in Unity)
 
 ### Common Errors
 - "ScriptRuntimeException: attempt to call a nil value", maybe you missed "b:" in front of the method? or "math." in front of "random()"
