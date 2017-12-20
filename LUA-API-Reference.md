@@ -424,6 +424,11 @@ bool JumpToAnimationTimeNormalized(string target, float time, bool stopPlaying =
     - note: in photosphere, all players are in 0,0,0 position, so they wont be visible unless moving
 - void HideOtherPlayers()
     - hide other players (their avatars)
+- float GetMultiplayerUpdateSpeed()
+    - Default update value is 15 secs
+- void SetMultiplayerUpdateSpeed(float delay)
+    - Set update speed (clamped to 0.16f - 9999f)
+    - Note: low values might cause heavy traffic on the server with many players online (and there is no automatic way to restart server if it crashes)
 
 ### Notifications
 - void ShowMessage(string message)
