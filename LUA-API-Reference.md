@@ -15,7 +15,7 @@
 - [Text](https://github.com/NTUSPMS/BinooAPI/wiki/LUA-API-Reference#text)
 - [Videos](https://github.com/NTUSPMS/BinooAPI/wiki/LUA-API-Reference#videos)
 - [PhotoSpheres](https://github.com/NTUSPMS/BinooAPI/wiki/LUA-API-Reference#photospheres)
-- [Sending Data to Server](https://github.com/NTUSPMS/BinooAPI/wiki/LUA-API-Reference#sending-data-to-server)
+- [Server Data](https://github.com/NTUSPMS/BinooAPI/wiki/LUA-API-Reference#sending-data-to-server)
 - [Debugging](https://github.com/NTUSPMS/BinooAPI/wiki/LUA-API-Reference#debugging)
 - [Audio and Sounds](https://github.com/NTUSPMS/BinooAPI/wiki/LUA-API-Reference#audio--sounds)
 - [Saving/Loading Local Data](https://github.com/NTUSPMS/BinooAPI/wiki/LUA-API-Reference#saving--loading-local-data)
@@ -356,9 +356,16 @@ bool JumpToAnimationTimeNormalized(string target, float time, bool stopPlaying =
 - void PhotoSphere_ShowSpheres()
     - shows photospheres
 
-### Sending Data To Server
+### Server Data
 - void ServerLog(string msg)
     - sends data to logging server, commandserver appends unique user id to the message
+- void SetData(string key, string data)
+    - sends data to server persistent dictionary
+    - internally dictionary key is prefixed with classid, to keep data within class: realkey=classid+key
+- void GetData(string key, string luaCallBack = "")
+    - gets data from server persistent dictionary
+    - if luaCallBack function name is defined, its called after client receives data
+    - internally dictionary key is prefixed with classid, to keep data within class: realkey=classid+key
 
 ### Debugging
 - void Log(string msg)
