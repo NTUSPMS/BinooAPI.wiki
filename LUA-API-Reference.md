@@ -15,7 +15,7 @@
 - [Text](https://github.com/NTUSPMS/BinooAPI/wiki/LUA-API-Reference#text)
 - [Videos](https://github.com/NTUSPMS/BinooAPI/wiki/LUA-API-Reference#videos)
 - [PhotoSpheres](https://github.com/NTUSPMS/BinooAPI/wiki/LUA-API-Reference#photospheres)
-- [Server Data](https://github.com/NTUSPMS/BinooAPI/wiki/LUA-API-Reference#sending-data-to-server)
+- [Server Data](https://github.com/NTUSPMS/BinooAPI/wiki/LUA-API-Reference#server-data)
 - [Debugging](https://github.com/NTUSPMS/BinooAPI/wiki/LUA-API-Reference#debugging)
 - [Audio and Sounds](https://github.com/NTUSPMS/BinooAPI/wiki/LUA-API-Reference#audio--sounds)
 - [Saving/Loading Local Data](https://github.com/NTUSPMS/BinooAPI/wiki/LUA-API-Reference#saving--loading-local-data)
