@@ -1,0 +1,15 @@
+### Queries
+- vector3 GetPosition(string target)
+    - get gameobject position
+    - result string is in format: x,y,z
+- bool FindObject(string target)
+    - returns true if gameobject can be founded, or false if not found
+- float TimeSinceLastTap()
+    - returns time in seconds since last tap event (accelerometer tap detection)
+    - returns negative value if no tap events yet
+- int TouchCount()
+    - returns touch count (how many fingers touching screen)
+- string GetUserName()
+    - returns username that has been set in character customizer
+    - note: this is not unique username, can be anything.
+    - Returns "Unknown" if not set
