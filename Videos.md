@@ -1,0 +1,29 @@
+### Videos
+- void PlayVideoYoutube360(string id)
+    - shows sphere and plays youtube 360 video on it (can use in any mode)
+    - id is youtube video_id
+- void PlayVideoYoutube2D(string id)
+    - shows quad plane and plays 2D video on it (can use in any mode)
+    - id is youtube video_id
+- void PlayLocalVideo360(string filename)
+    - shows sphere and plays 360 video on it (can use in any mode)
+    - video should be in sdcard, at binoo folder:  "This PC\Galaxy S4\Card\binoo\"
+- void PlayLocalVideo2D(string filename)
+    - shows quad plane and plays 2D video on it (can use in any mode)
+    - video should be in sdcard, at binoo folder:  "This PC\Galaxy S4\Card\binoo\"
+- void HideVideoPlayers()
+    - hides and stops video players
+- bool VideoExists(string url)
+    - Checks if locally download video exists
+    - TODO: to be renamed..
+- bool VideoExistsSDCard(string filePath)
+    - Checks if video file exists on SDCard *android
+    - on editor its: 'd:/data/binoo/' *to be changed..
+- void SeekVideoTo(int timems)
+    - rewinds to time in current video player
+- int VideoLength()
+    - returns current video duration
+    - returns -1 if no active video
+- int VideoSeekPosition()
+    - returns current video seek position
+    - returns -1 if no active video
