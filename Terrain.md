@@ -19,4 +19,6 @@ void SetTerrainTextureFromLibrary(string id, string libraryTexture, int tileSize
     - assign texture from library to terrain
     - optional texture tiling size
     - Available library textures: "asphalt,bark_black_pine,base_wood,blue_plastic,ceramic,church_tiles,cobblestone,concrete_tiles,fabric_suit_vintage,flooring_board,forest_ground,grass,ground_beach,ground_moss,ground_mud,hexagon_path,macro_hull,marble,metalplate,metropolian_street,moss,paving_stone,sand1,sand2,stylised_brick,stylised_ice,stylised_rock,wood_planks"
-
+- void SetTerrainTreemap(string id, string url, float treeThreshold, float treeDensity, float treeSize, bool resetTrees=true, bool invert = false)
+    - Paint trees to terrain, using splat texture (RGB colors are used for each tree)
+    - Note: First you must assign trees to terrain using [TODO]
