@@ -15,7 +15,8 @@
 - void SetTerrainHeightmap(string id, string url, float heightScale = 1, bool invert = false)
     - loads grayscale heightmap and assigns to terrain
     - after loading and processing, WaitForMe bool is set to false
-- void SetTerrainTextureFromLibrary(string id, string libraryTexture)
+void SetTerrainTextureFromLibrary(string id, string libraryTexture, int tileSizeX = 15, int tileSizeY = 15)
     - assign texture from library to terrain
+    - optional texture tiling size
     - Available library textures: "asphalt,bark_black_pine,base_wood,blue_plastic,ceramic,church_tiles,cobblestone,concrete_tiles,fabric_suit_vintage,flooring_board,forest_ground,grass,ground_beach,ground_moss,ground_mud,hexagon_path,macro_hull,marble,metalplate,metropolian_street,moss,paving_stone,sand1,sand2,stylised_brick,stylised_ice,stylised_rock,wood_planks"
 
