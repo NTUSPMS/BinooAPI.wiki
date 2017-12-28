@@ -9,3 +9,7 @@
 - void SetMultiplayerUpdateSpeed(float delay)
     - Set update speed (clamped to 0.16f - 9999f)
     - Note: low values might cause heavy traffic on the server with many players online (and there is no automatic way to restart server if it crashes)
+- string[] GetPlayerNames()
+    - Returns array of player names (this current client is listed as a first name)
+    - Note: Requires ShowOtherPlayers() to be enabled, so that other players are created in the world
+    - Note: Player names are not yet sent to clients, so youll see their ip+port instead as an unique id
