@@ -1,9 +1,9 @@
 ### Player
 - void TogglePlayerMovement(bool toggle)
     - enable player movement (as in terrain level)
-- Vector3 GetPlayerPosition()
-    - returns (this) player position
-    - result string is in format: x,y,z
+- float[] GetPlayerPosition()
+    - returns (this current client) player position
+    - result is float array, note: lua array starts from 1
 - void SetPlayerPosition(float x, float y, float z)
     - sets players position
 - void TweenMovePlayer(float x, float y, float z, float duration)
