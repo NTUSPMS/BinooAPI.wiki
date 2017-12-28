@@ -1,6 +1,6 @@
 ### Queries
 - vector3 GetPosition(string target)
-    - get gameobject position
+    - get gameobjects position
     - result string is in format: x,y,z
 - bool FindObject(string target)
     - returns true if gameobject can be founded, or false if not found
@@ -13,3 +13,5 @@
     - returns username that has been set in character customizer
     - note: this is not unique username, can be anything.
     - Returns "Unknown" if not set
+- bool IsSelfPaced()
+    - returns true if clien is in selfpaced mode
