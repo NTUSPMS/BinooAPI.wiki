@@ -1,7 +1,7 @@
 ### Queries
-- vector3 GetPosition(string target)
+- float[] GetPosition(string target)
     - get gameobjects position
-    - result string is in format: x,y,z
+    - result is float[] array: p[0] = x, p[1] = y, p[2] = z
 - bool FindObject(string target)
     - returns true if gameobject can be founded, or false if not found
 - float TimeSinceLastTap()
