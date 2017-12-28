@@ -13,3 +13,9 @@
     - Returns array of player names (this current client is listed as a first name)
     - Note: Requires ShowOtherPlayers() to be enabled, so that other players are created in the world
     - Note: Player names are not yet sent to clients, so youll see their ip+port instead as an unique id
+- float[] GetPlayerPosition(string id)
+    - returns multiplayers world position, using id from GetPlayerNames()
+    - returns float array
+- int GetAmountOfConnectedPlayers()
+    - returns how many players are connected
+    - Note: also returns 0 if no other player has spawned yet (there is small delay before players spawn after joining)
