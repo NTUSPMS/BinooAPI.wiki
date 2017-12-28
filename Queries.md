@@ -2,6 +2,7 @@
 - float[] GetPosition(string target)
     - get gameobjects position
     - result is float[] array: p[0] = x, p[1] = y, p[2] = z
+    - if cannot find gameobject, returns -1,-1,-1
 - bool FindObject(string target)
     - returns true if gameobject can be founded, or false if not found
 - float TimeSinceLastTap()
