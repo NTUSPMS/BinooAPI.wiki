@@ -8,3 +8,6 @@
     - sets players position
 - void TweenMovePlayer(float x, float y, float z, float duration)
     - animates player position movement
+- void ResetPlayerPosition()
+    - Resets player position and rotation for current mode
+    - Example: if you are in Photosphere mode, player is moved to center again
