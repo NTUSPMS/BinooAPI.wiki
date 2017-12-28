@@ -14,4 +14,7 @@
     - note: this is not unique username, can be anything.
     - Returns "Unknown" if not set
 - bool IsSelfPaced()
-    - returns true if clien is in selfpaced mode
+    - returns true if client is in selfpaced mode
+- bool isOfflineMode()
+    - returns true if client is in offline mode
+    - Note: not really useful right now, because if client is offline, it doesnt load scripts from server first
