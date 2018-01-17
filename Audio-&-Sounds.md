@@ -10,3 +10,5 @@
     - plays sound from built-in library
 - void StopAllSounds()
     - stops currently playing sound clips (including AUDIO command sound loaded from url)
+- void PlaySoundFromURL(string url)
+    - loads and plays sound from URL (must be mp3 or wav)
