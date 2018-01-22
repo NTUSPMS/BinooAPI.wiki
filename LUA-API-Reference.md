@@ -2,6 +2,7 @@
 - [Animation Component](https://github.com/NTUSPMS/BinooAPI/wiki/Animation-Component)
 - [Audio and Sounds](https://github.com/NTUSPMS/BinooAPI/wiki/Audio-&-Sounds)
 - [Callback Events](https://github.com/NTUSPMS/BinooAPI/wiki/Callback-Events)
+- [Client Control](https://github.com/NTUSPMS/BinooAPI/wiki/Client-Control)
 - [Controlling Modes & Scripts](https://github.com/NTUSPMS/BinooAPI/wiki/Controlling-Modes-&-Scripts)
 - [Creating GameObjects](https://github.com/NTUSPMS/BinooAPI/wiki/Creating-GameObjects)
 - [Debugging](https://github.com/NTUSPMS/BinooAPI/wiki/Debugging)
