@@ -27,3 +27,9 @@
 - int VideoSeekPosition()
     - returns current video seek position
     - returns -1 if no active video
+- void PlayURLVideo2D(string url)
+    - plays 2D video from url (this needs to be the actual video url, like http://download.blender.org/peach/bigbuckbunny_movies/BigBuckBunny_320x180.mp4)
+    - can be also used to play HLS, RTSP video streams ( http://qthttp.apple.com.edgesuite.net/1010qwoeiuryfg/sl.m3u8 , rtsp://184.72.239.149/vod/mp4:BigBuckBunny_175k.mov )
+    - Note: RTSP currently only works in Android devices
+- void PlayURLVideo360(string url)
+    - Same as PlayURLVideo2D() but plays video on 360'sphere
