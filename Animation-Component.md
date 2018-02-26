@@ -5,6 +5,8 @@
 - float GetAnimationLength(string target)
     - returns length of first animation component
     - if no animation component is founded, returns -1
+- float GetAnimationTime(string target)
+    - current play position
 - float GetAnimationTimeNormalized(string target)
     - same as  above, but using normalized time 0-1
 - bool JumpToAnimationTime(string target, float time, bool stopPlaying = false)
