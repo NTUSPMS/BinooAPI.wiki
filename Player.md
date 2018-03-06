@@ -11,3 +11,5 @@
 - void ResetPlayerPosition()
     - Resets player position and rotation for current mode
     - Example: if you are in Photosphere mode, player is moved to center again
+- void TogglePlayerPlatform(bool state)
+    - Toggles visibility for the floating platform under the player (it will follow player if player moves)
