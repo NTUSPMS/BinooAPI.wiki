@@ -33,3 +33,6 @@
     - Note: RTSP currently only works in Android devices
 - void PlayURLVideo360(string url)
     - Same as PlayURLVideo2D() but plays video on 360'sphere
+- void PlayYoutubeStream360(string videoid)
+    - play youtube live stream 360 video
+    - NOTE: video id is the end part only: rhy_EjvT1S0
