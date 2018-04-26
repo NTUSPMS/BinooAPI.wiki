@@ -1,14 +1,14 @@
 ### Audio & Sounds
-- void PlaySynth(string soundString)
+- `void PlaySynth(string soundString)`
     - play procedural audio effects using https://github.com/zeh/usfxr
     - example soundStrings:
         - pickup coin "0,.5,,.0763,.4372,.2188,.3,.5305,,,,,,,,,.5,.6701,,,,,,,,1,,,,,,"
         - laser "0,.5,,.111,.1587,.3237,.3,.6699,.2,-.3305,,,,,,,,,,,.7683,-.5274,,,,1,,,.2155,,,"
         - explosion "3,.5,,.1525,.7683,.3475,.3,.6844,,-.3436,,,,,,,.1537,.6979,,,,,,,,1,,,,,,"
         - blip "0,.5,,.1526,,.1299,.3,.581,,,,,,,,,,,,,.3828,,,,,1,,,.1,,,"
-- void PlaySound(string soundName)
+- `void PlaySound(string soundName)`
     - plays sound from built-in library
-- void StopAllSounds()
+- `void StopAllSounds()`
     - stops currently playing sound clips (including AUDIO command sound loaded from url)
-- void PlaySoundFromURL(string url)
+- `void PlaySoundFromURL(string url)`
     - loads and plays sound from URL (must be mp3 or wav)
