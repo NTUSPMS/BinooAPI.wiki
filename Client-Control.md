@@ -1,2 +1,2 @@
-- void ToggleSelfpacedMenu(bool state)
+- `void ToggleSelfpacedMenu(bool state)`
     - Hides/Shows selfpaced top menu (if in selfpaced mode)
