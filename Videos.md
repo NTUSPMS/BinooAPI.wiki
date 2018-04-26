@@ -33,6 +33,19 @@
     - Note: RTSP currently only works in Android devices
 - void PlayURLVideo360(string url)
     - Same as PlayURLVideo2D() but plays video on 360'sphere
+
+### Streaming
+- void PlayYoutubeStream2D(string videoid)
+    - play youtube live stream 360 video
+    - NOTE: video id is the end part only: rhy_EjvT1S0
 - void PlayYoutubeStream360(string videoid)
     - play youtube live stream 360 video
     - NOTE: video id is the end part only: rhy_EjvT1S0
+- void PlayYoutubeChannelStream2D(string channelID)
+    - play youtube live stream 360 video
+    - channel id is at https://support.google.com/youtube/answer/3250431?hl=en (also visible when click users channel)
+    - NOTE: doesnt support channel with multiple live streams
+- void PlayYoutubeChannelStream360(string channelID)
+    - play youtube live stream 360 video
+    - channel id is at https://support.google.com/youtube/answer/3250431?hl=en (also visible when click users channel)
+    - NOTE: doesnt support channel with multiple live streams
