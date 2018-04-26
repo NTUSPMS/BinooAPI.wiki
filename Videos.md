@@ -1,51 +1,51 @@
 ### Videos
-- void PlayVideoYoutube360(string id)
+- `void PlayVideoYoutube360(string id)`
     - shows sphere and plays youtube 360 video on it (can use in any mode)
     - id is youtube video_id
-- void PlayVideoYoutube2D(string id)
+- `void PlayVideoYoutube2D(string id)`
     - shows quad plane and plays 2D video on it (can use in any mode)
     - id is youtube video_id
-- void PlayLocalVideo360(string filename)
+- `void PlayLocalVideo360(string filename)`
     - shows sphere and plays 360 video on it (can use in any mode)
     - video should be in sdcard, at binoo folder:  "This PC\Galaxy S4\Card\binoo\"
-- void PlayLocalVideo2D(string filename)
+- `void PlayLocalVideo2D(string filename)`
     - shows quad plane and plays 2D video on it (can use in any mode)
     - video should be in sdcard, at binoo folder:  "This PC\Galaxy S4\Card\binoo\"
-- void HideVideoPlayers()
+- `void HideVideoPlayers()`
     - hides and stops video players
-- bool VideoExists(string url)
+- `bool VideoExists(string url)`
     - Checks if locally download video exists
     - TODO: to be renamed..
-- bool VideoExistsSDCard(string filePath)
+- `bool VideoExistsSDCard(string filePath)`
     - Checks if video file exists on SDCard *android
     - on editor its: 'd:/data/binoo/' *to be changed..
-- void SeekVideoTo(int timems)
+- `void SeekVideoTo(int timems)`
     - rewinds to time in current video player
-- int VideoLength()
+- `int VideoLength()`
     - returns current video duration
     - returns -1 if no active video
-- int VideoSeekPosition()
+- `int VideoSeekPosition()`
     - returns current video seek position
     - returns -1 if no active video
-- void PlayURLVideo2D(string url)
+- `void PlayURLVideo2D(string url)`
     - plays 2D video from url (this needs to be the actual video url, like http://download.blender.org/peach/bigbuckbunny_movies/BigBuckBunny_320x180.mp4)
     - can be also used to play HLS, RTSP video streams ( http://qthttp.apple.com.edgesuite.net/1010qwoeiuryfg/sl.m3u8 , rtsp://184.72.239.149/vod/mp4:BigBuckBunny_175k.mov )
     - Note: RTSP currently only works in Android devices
-- void PlayURLVideo360(string url)
+- `void PlayURLVideo360(string url)`
     - Same as PlayURLVideo2D() but plays video on 360'sphere
 
-### Streaming
-- void PlayYoutubeStream2D(string videoid)
+### Youtube Livestream Playback
+- `void PlayYoutubeStream2D(string videoid)`
     - play youtube live stream 360 video
     - NOTE: video id is the end part only: rhy_EjvT1S0
-- void PlayYoutubeStream360(string videoid)
+- `void PlayYoutubeStream360(string videoid)`
     - play youtube live stream 360 video
     - NOTE: video id is the end part only: rhy_EjvT1S0
-- void PlayYoutubeChannelStream2D(string channelID)
+- `void PlayYoutubeChannelStream2D(string channelID)`
     - play youtube live stream 360 video
     - channel id is at https://support.google.com/youtube/answer/3250431?hl=en (also visible when click users channel)
     - NOTE: doesnt support channel with multiple live streams
-- void PlayYoutubeChannelStream360(string channelID)
+- `void PlayYoutubeChannelStream360(string channelID)`
     - play youtube live stream 360 video
     - channel id is at https://support.google.com/youtube/answer/3250431?hl=en (also visible when click users channel)
     - NOTE: doesnt support channel with multiple live streams
