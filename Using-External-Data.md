@@ -29,3 +29,6 @@
     - Note: drawDebugOnly wont show mesh to the user, because its at 0,0,0
 - void ParseBVHFromString(string targetObj, string key, bool drawDebugOnly = false, bool zIsUp = true)
     - Same as above, but takes string from internal string dictionary, with given string 'key'
+
+### Examples
+https://github.com/NTUSPMS/BinooAPI/tree/master/ExternalAssets
